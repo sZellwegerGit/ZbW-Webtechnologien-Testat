@@ -1,0 +1,52 @@
+:root {
+    font-family: var(--font-family);
+}
+
+body {
+    margin: unset;
+    background-color: var(--color-bg);
+}
+
+.page-body {
+    margin: 8px;
+}
+
+.tabs {
+    background-color: var(--color-2);;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.tab {
+    background-color: var(--color-1);
+    border-radius: 2px;
+    box-shadow: none;
+    border: 1px solid var(--color-4);
+    height: 25px;
+    line-height: 25px;
+    text-decoration: none;
+    width: 125px;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-right: 16px;
+    margin-left: 16px;
+    text-align: center;
+    color: var(--color-text);
+}
+
+.tab:hover {
+    background-color: var(--color-2);
+}
+
+.about {} 
+
+#about-image {
+    float: left; 
+    margin-right: 8px;
+    width: 150px;
+    height: 150px;
+}
+
+#about-text {}
