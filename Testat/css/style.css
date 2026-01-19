@@ -1,10 +1,20 @@
+@import url("../css/normalize.css");
+
 :root {
     font-family: var(--font-family);
 }
 
 body {
     margin: unset;
-    background-color: var(--color-bg);
+    /*background-color: var(--color-bg);*/
+    font-family: custom-font;
+    background-image: url("../assets/background.jpg");
+    font-size: 16px;
+}
+
+@font-face {
+  font-family: custom-font;
+  src: url("../assets/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf");
 }
 
 .page-body {
@@ -104,6 +114,45 @@ body {
 
   .cv-element {
     margin: 8px;
+    background-color: var(--color-1);
+    padding: 8px;
+    border-radius: 8px;
+  }
+
+  .news-details {
+  }
+
+  .details-title {
+    text-decoration: underline;
+    margin: 8px;
+  }
+
+  .details-quote {}
+
+  .details-text {
+    margin: 8px;
+  }
+
+  .news-list {
+  }
+
+  .news-entry {
+    text-align: center;
+    margin: 16px;
+    margin-bottom: 64px;
+    text-decoration: none;
+    
+  }
+
+  .news-entry > a {
+    float: right;
+  }
+
+  a:focus,
+  button:focus,
+  input:focus {
+    outline: 3px solid #005fcc;
+    outline-offset: 3px;
   }
 
   h5 {
