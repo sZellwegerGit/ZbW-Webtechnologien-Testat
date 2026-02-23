@@ -72,6 +72,15 @@ body {
   background-color: var(--color-2);
 }
 
+.home {
+  font-weight: 800;
+  text-align: center;
+}
+
+.home-text {
+  text-align: center;
+}
+
 #about-image {
   float: left;
   margin-right: 8px;
