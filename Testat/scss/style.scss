@@ -1,12 +1,14 @@
-@import url("./normalize.css");
+@use "template";
+
+@import "../css/normalize.css";
 
 :root {
+    --font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-family: var(--font-family);
 }
 
 body {
     margin: unset;
-    /*background-color: var(--color-bg);*/
     font-family: custom-font;
     background-image: url("../assets/background.jpg");
     font-size: 16px;
@@ -99,15 +101,15 @@ body {
 }
 
 .box-group {
-  display: grid;
+  @include template.box-group-template;
   grid-template-columns: 1fr;
   gap: 5px;
 }
 
 .box-group-cv {
+  @include template.box-group-template;
   max-width: 800px;
   margin: 8px;
-  display: grid;
   grid-template-columns: 200px 1fr;
   column-gap: 30px;
 }

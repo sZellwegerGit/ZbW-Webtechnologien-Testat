@@ -1,0 +1,27 @@
+@use "sass:math";
+
+$window-widths: 768, 600;
+
+@each $width in $window-widths {
+  @media only screen and (max-width: calc($width * 1px)) {
+    body {
+      font-size: calc(12px - math.floor(math.div(1200, $width)) * 1px);
+    }
+  
+    .tabs {
+      height: calc(3em + 1em);
+    }
+  
+    .tab {
+      height: 15px;
+      line-height: 15px;
+      width: 55px;
+      overflow: hidden;
+    }
+  
+    .box-group-cv {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+}

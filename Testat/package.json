@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "build-css": "sass scss/builder.scss > css/generated.css"
+  },
+  "dependencies": {
+    "sass": "^1.97.3"
+  }
+}

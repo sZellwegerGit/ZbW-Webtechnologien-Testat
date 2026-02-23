@@ -1,0 +1,233 @@
+@import "../css/normalize.css";
+:root {
+  --color-1: #6E8CFB;
+  --color-2: #636CCB;
+  --color-3: #50589C;
+  --color-4: #50589C;
+  --color-bg: #FEF3E2;
+  --color-text: #222222;
+  --color-text-muted: #666666;
+  --color-text-inverse: #ffffff;
+  --color-border: #dddddd;
+  --color-border-dark: #aaaaaa;
+  --color-success: #4caf50;
+  --color-warning: #ffc107;
+  --color-error: #f44336;
+  --color-info: #2196f3;
+}
+
+:root {
+  --font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-family: var(--font-family);
+}
+
+body {
+  margin: unset;
+  font-family: custom-font;
+  background-image: url("../assets/background.jpg");
+  font-size: 16px;
+}
+
+@font-face {
+  font-family: custom-font;
+  src: url("../assets/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf");
+}
+.page-body {
+  margin: 8px;
+}
+
+.tabs {
+  background-color: var(--color-2);
+  width: 100%;
+  height: 4em;
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.tab {
+  background-color: var(--color-1);
+  border-radius: 4px;
+  box-shadow: none;
+  border: 1px solid var(--color-4);
+  height: 25px;
+  line-height: 25px;
+  width: 125px;
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-right: 16px;
+  margin-left: 16px;
+  text-align: center;
+  padding: 8px;
+}
+
+.tab-decoration {
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.tab:hover {
+  background-color: var(--color-2);
+}
+
+#about-image {
+  float: left;
+  margin-right: 8px;
+  width: 150px;
+  height: 150px;
+}
+
+.table-header {
+  text-align: left;
+}
+
+.table-content {
+  text-align: right;
+}
+
+#form-design {
+  background-color: var(--color-1);
+  padding-top: 4px;
+  padding-left: 8px;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: auto;
+  background: var(--color-1);
+  padding: 20px;
+  border-radius: 6px;
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 15px;
+}
+
+.box-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+}
+
+.box-group-cv {
+  display: grid;
+  max-width: 800px;
+  margin: 8px;
+  grid-template-columns: 200px 1fr;
+  column-gap: 30px;
+}
+
+.cv-element {
+  margin: 8px;
+  background-color: var(--color-1);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.details-title {
+  text-decoration: underline;
+  margin: 8px;
+}
+
+.details-text {
+  margin: 8px;
+}
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.news-entry {
+  text-align: left;
+  margin: 16px;
+  margin-bottom: 64px;
+  text-decoration: none;
+  float: left;
+}
+
+.news-entry > a {
+  float: right;
+}
+
+a:focus,
+button:focus,
+input:focus {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
+
+h5 {
+  margin: 0;
+}
+
+label {
+  font-size: 14px;
+}
+
+input, textarea, button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  background: var(--color-success);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+button > .accept {
+  background: var(--color-success);
+}
+
+button > .cancel {
+  background: var(--color-error);
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+@media only screen and (max-width: 768px) {
+  body {
+    font-size: 11px;
+  }
+  .tabs {
+    height: 4em;
+  }
+  .tab {
+    height: 15px;
+    line-height: 15px;
+    width: 55px;
+    overflow: hidden;
+  }
+  .box-group-cv {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media only screen and (max-width: 600px) {
+  body {
+    font-size: 10px;
+  }
+  .tabs {
+    height: 4em;
+  }
+  .tab {
+    height: 15px;
+    line-height: 15px;
+    width: 55px;
+    overflow: hidden;
+  }
+  .box-group-cv {
+    display: flex;
+    flex-direction: column;
+  }
+}
