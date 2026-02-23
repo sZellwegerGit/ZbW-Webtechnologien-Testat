@@ -1,4 +1,4 @@
-@import url("../css/normalize.css");
+@import url("./normalize.css");
 
 :root {
     font-family: var(--font-family);
@@ -96,94 +96,96 @@ body {
     display: grid;
     grid-template-columns: 1fr;
     row-gap: 15px;
-  }
+}
 
-  .box-group {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 5px;
-  }
+.box-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+}
 
-  .box-group-cv {
-    max-width: 800px;
-    margin: 8px;
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    column-gap: 30px;
-  }
+.box-group-cv {
+  max-width: 800px;
+  margin: 8px;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  column-gap: 30px;
+}
 
-  .cv-element {
-    margin: 8px;
-    background-color: var(--color-1);
-    padding: 8px;
-    border-radius: 8px;
-  }
+.cv-element {
+  margin: 8px;
+  background-color: var(--color-1);
+  padding: 8px;
+  border-radius: 8px;
+}
 
-  .news-details {
-  }
+.news-details {
+}
 
-  .details-title {
-    text-decoration: underline;
-    margin: 8px;
-  }
+.details-title {
+  text-decoration: underline;
+  margin: 8px;
+}
 
-  .details-quote {}
+.details-quote {}
 
-  .details-text {
-    margin: 8px;
-  }
+.details-text {
+  margin: 8px;
+}
 
-  .news-list {
-  }
+.news-list {
+  display: flex;
+  flex-direction: column;
+}
 
-  .news-entry {
-    text-align: center;
-    margin: 16px;
-    margin-bottom: 64px;
-    text-decoration: none;
-    
-  }
+.news-entry {
+  text-align: left;
+  margin: 16px;
+  margin-bottom: 64px;
+  text-decoration: none;
+  float: left;
+}
 
-  .news-entry > a {
-    float: right;
-  }
+.news-entry > a {
+  float: right;
+}
 
-  a:focus,
-  button:focus,
-  input:focus {
-    outline: 3px solid #005fcc;
-    outline-offset: 3px;
-  }
+a:focus,
+button:focus,
+input:focus {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
 
-  h5 {
-    margin: 0;
-  }
+h5 {
+  margin: 0;
+}
 
-  label {
-    font-size: 14px;
-  }
+label {
+  font-size: 14px;
+}
 
-  input, textarea, button {
-    padding: 8px;
-    font-size: 14px;
-  }
+input, textarea, button {
+  padding: 8px;
+  font-size: 14px;
+}
 
-  button {
-    cursor: pointer;
-    background: var(--color-success);
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-  }
+button {
+  cursor: pointer;
+  background: var(--color-success);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
 
-  button > .accept {
-    background: var(--color-success);
-  }
+button > .accept {
+  background: var(--color-success);
+}
 
-  button > .cancel {
-    background: var();
-  }
+button > .cancel {
+  background: var(--color-error);
+}
 
-  button:hover {
-    background: #0056b3;
-  }
+button:hover {
+  background: #0056b3;
+}

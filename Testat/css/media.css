@@ -1,6 +1,6 @@
 @media only screen and (max-width: 768px) {
     body {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .tabs {
@@ -8,11 +8,15 @@
     }
 
     .tab {
-        height: 20px;
-        line-height: 20px;
-        width: 75px;
-        padding: 4px;
+        height: 15px;
+        line-height: 15px;
+        width: 55px;
         overflow: hidden;
+    }
+
+    .box-group-cv {
+        display: flex;
+        flex-direction: column;
     }
 }
 
