@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="/css/generated.css">
+    </head>
+    <body>
+        <ul class="tabs">
+            <li class="tab"><a class="tab-decoration" href="/index.html">Home</a></li>
+            <li class="tab"><a class="tab-decoration" href="/src/about.html">Über</a></li>
+            <li class="tab"><a class="tab-decoration" href="/src/news.html">Neuigkeiten</a></li>
+            <li class="tab"><a class="tab-decoration" href="/src/notice.html">Impressum</a></li>
+            <li class="tab"><a class="tab-decoration" href="/src/feedback.html">Feedback</a></li>
+        </ul>
+        <div>
+            <div class="news-entry">
+                <h3 id="title" class="details-title"></h3>
+                <blockquote class="details-quote">
+                    <q id="summary"></q>
+                </blockquote>
+                <p id="text" class="details-text"></p>
+            </div>
+        </div>
+    </body>
+</html>
+
+<script>
+    async function getArticle() {
+        const ENDPOINT = "http://localhost:5000"
+        const params = new URLSearchParams(window.location.search);
+        const id = params.get("Id");
+        console.log(id)
+        const response = await fetch(`${ENDPOINT}/article?Id=${id}`)
+        if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+        }
+        const json = await response.json()
+        document.getElementById("title").textContent = json.Titel;
+        document.getElementById("summary").textContent = json.Summary;
+        document.getElementById("text").textContent = json.Text;
+    }
+
+    getArticle();
+</script>

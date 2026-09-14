@@ -3,4 +3,23 @@ Für die Schule
 
 ## Run
 
-Right-Click on index.html file and select "Open with Live Server" to run a web server on the local device
+### Start Backend
+
+```bash
+	cd Backend
+	node server.js
+```
+
+### Start Frontend
+
+```bash
+	cd Frontend
+	http-server
+```
+
+### Start Editor
+
+```bash
+	cd Editor
+	npm run dev
+```

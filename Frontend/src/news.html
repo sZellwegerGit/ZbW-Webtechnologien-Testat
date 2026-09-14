@@ -11,32 +11,44 @@
             <li class="tab"><a class="tab-decoration" href="/src/notice.html">Impressum</a></li>
             <li class="tab"><a class="tab-decoration" href="/src/feedback.html">Feedback</a></li>
         </ul>
-        <div class="news-list">
-            <div class="news-entry">
-                <h3>Die Stadt, die jeden Dienstag rückwärts läuft</h3>
-                <p>In einer unscheinbaren Kleinstadt beschließt die Zeitverwaltung, den Dienstag testweise rückwärts ablaufen zu lassen. Die Folgen sind überraschend logisch und völlig absurd.</p>
-                <a href="/src/news-1.html"><button class="read-more-button">Mehr Lesen</button></a>
-            </div>
-            <div class="news-entry">
-                <h3>Forscher entdecken Katze, die nur in geschlossenen Kartons existiert</h3>
-                <p>Ein internationales Forscherteam steht vor einem Rätsel mit Schnurrhaaren. Eine Katze scheint ausschließlich in zugeklebten Kartons nachweisbar zu sein.</p>
-                <a href="/src/news-2.html"><button class="read-more-button">Mehr Lesen</button></a>
-            </div>
-            <div class="news-entry">
-                <h3>Start-up verkauft Stille im Abo</h3>
-                <p>Ein junges Unternehmen verspricht absolute Ruhe gegen monatliche Gebühr und trifft damit den Nerv einer überlauten Gesellschaft.</p>
-                <a href="/src/news-3.html"><button class="read-more-button">Mehr Lesen</button></a>
-            </div>
-            <div class="news-entry">
-                <h3>Der Regenbogen, der nur nachts singt</h3>
-                <p>Ein Regenbogen taucht jeden Abend auf und gibt Konzerte, die nur nach Einbruch der Dunkelheit hörbar sind. Wissenschaftler sind ratlos, Musiker begeistert.</p>
-                <a href="/src/news-4.html"><button class="read-more-button">Mehr Lesen</button></a>
-            </div>
-            <div class="news-entry">
-                <h3>Bibliothek der vergessenen Gedanken eröffnet</h3>
-                <p>Eine neue Bibliothek sammelt Gedanken, Ideen und Erinnerungen, die Menschen nicht mehr abrufen können – und verleiht sie auf Zeit.</p>
-                <a href="/src/news-5.html"><button class="read-more-button">Mehr Lesen</button></a>
-            </div>
-        </div>
+        <div id="news-list" class="news-list"></div>
     </body>
 </html>
+
+<script>
+    async function getArticles() {
+        const ENDPOINT = "http://localhost:5000"
+        const response = await fetch(`${ENDPOINT}/articles`)
+        if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+        }
+        const json = await response.json()
+        for (const entry of json) {
+            const list = document.getElementById("news-list");
+
+            const div = document.createElement("div");
+            div.className = "news-entry";
+
+            const title = document.createElement("h3");
+            title.textContent = entry.Titel;
+
+            const summary = document.createElement("p");
+            summary.textContent = entry.Summary;
+
+            const a = document.createElement("a");
+            a.href=`/src/news-display.html?Id=${entry.Id}`;
+            const button = document.createElement("button");
+            button.className = "read-more-button"
+            button.textContent = "Read More"
+            a.appendChild(button)
+
+            div.appendChild(title);
+            div.appendChild(summary);
+            div.appendChild(a);
+
+            list.appendChild(div);
+        }
+    }
+
+     getArticles();
+</script>

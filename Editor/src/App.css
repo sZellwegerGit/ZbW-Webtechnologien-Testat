@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f6f8;
+  color: #222;
+}
+
+.header {
+  height: 64px;
+  padding: 0 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.right-header {
+  margin-left: auto;
+
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.header-button,
+.edit-article-button {
+  padding: 9px 16px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+
+  background-color: #fff;
+  color: #333;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: background-color 0.15s ease,
+              border-color 0.15s ease;
+}
+
+.header-button:hover,
+.edit-article-button:hover {
+  background-color: #f3f4f6;
+  border-color: #b9bec6;
+}
+
+.header-button:active,
+.edit-article-button:active {
+  background-color: #e5e7eb;
+}
+
+.body {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.articles-container {
+  width: 100%;
+}
+
+.create-article-button,
+.save-button {
+  padding: 10px 18px;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #2563eb;
+  color: #fff;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: background-color 0.15s ease;
+}
+
+.create-article-button {
+  margin-bottom: 24px;
+}
+
+.create-article-button:hover,
+.save-button:hover {
+  background-color: #1d4ed8;
+}
+
+.create-article-button:active,
+.save-button:active {
+  background-color: #1e40af;
+}
+
+.article-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.article,
+.edit-container {
+  padding: 20px;
+
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.article-title {
+  margin-bottom: 6px;
+
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.article-summary {
+  margin-bottom: 12px;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.article-text {
+  margin: 0 0 18px;
+
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.edit-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.edit-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.edit-input,
+.edit-textarea {
+  width: 100%;
+  padding: 10px 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+
+  background-color: #fff;
+  color: #222;
+
+  font-family: inherit;
+  font-size: 15px;
+
+  outline: none;
+
+  transition: border-color 0.15s ease,
+              box-shadow 0.15s ease;
+}
+
+.edit-input:focus,
+.edit-textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.edit-textarea {
+  min-height: 250px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.delete-button {
+  padding: 9px 18px;
+
+  border: 1px solid #dc2626;
+  border-radius: 6px;
+
+  background-color: #fff;
+  color: #dc2626;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: background-color 0.15s ease,
+              color 0.15s ease;
+}
+
+.delete-button:hover {
+  background-color: #dc2626;
+  color: #fff;
+}
